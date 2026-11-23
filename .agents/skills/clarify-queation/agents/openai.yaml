@@ -1,0 +1,7 @@
+interface:
+  display_name: "clarify queation"
+  short_description: "通过一轮简短补问澄清目标与遗漏信息，整理成可以直接复制使用的完整提问。"
+  default_prompt: "$clarify-queation 请帮我澄清问题。一次列出关键补问，等我统一回答后整理成完整提问。"
+
+policy:
+  allow_implicit_invocation: true

@@ -2,6 +2,20 @@
 
 个人长期维护的 Agent Skills 集合。Skill 按 Codex 规范放在 .agents/skills/，可随仓库版本管理，并在此仓库中使用。
 
+## 提问澄清
+
+[clarify queation](.agents/skills/clarify-queation/SKILL.md) 帮助用户完善模糊、覆盖不足或没有直击核心的问题。通过一轮简短补问，整理成可直接复制给 AI 的完整提问。通常一次提出 2～4 个问题，最多 5 个；允许回答“不知道”，用户要求继续深入时才追加问题。
+
+主动调用示例：
+
+```text
+请帮我澄清问题：我想探索一个不熟悉的研究方向，但还说不清具体需求。
+```
+
+也可以使用 `$clarify-queation`。普通问题即使模糊也不会因此主动启动流程。引用调用短语、讨论技能设计或明确要求不要澄清时，同样不启动流程。
+
+完整交互示例见[问答样例](.agents/skills/clarify-queation/references/examples.md)。该技能为本仓库原创内容，显示名称保留 `clarify queation`，目录和技能标识为 `clarify-queation`。本次已同步到服务器的 `/root/.codex/skills/clarify-queation/`。其他机器使用时，将该目录复制到对应的 Codex 技能目录，并确认技能已被发现。中文调用的实际识别效果需要在目标环境试用确认。
+
 ## 代码库理解与源码学习
 
 | Skill | 用途 | 来源版本 | 许可证 |
