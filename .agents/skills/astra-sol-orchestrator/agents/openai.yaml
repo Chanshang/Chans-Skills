@@ -1,0 +1,5 @@
+interface:
+  display_name: "Astra 与 Sol 协作"
+  short_description: "Astra 对齐目标并展示分工，Sol 执行，最后由 Astra 验收"
+policy:
+  allow_implicit_invocation: false
