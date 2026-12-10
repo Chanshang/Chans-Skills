@@ -31,6 +31,15 @@
 - https://github.com/milad-ahmd/agent-skills/tree/81d48414f0c413a32c97524b60386c463c85e6a7/skills/codebase-explainer
 - https://github.com/poteto/how/tree/b1ef42969ea7a2bb50aa26c2480274828a0385e7/skills/how
 
+## 调研与前端设计
+
+| Skill | 用途 | 来源版本 | 许可证 |
+|---|---|---|---|
+| [gemini-deep-research](.agents/skills/gemini-deep-research/SKILL.md) | 将复杂调研拆成并行检索方向，核验一手来源并汇总为带引用的报告 | [Google Gemini DemoLab @ 482f4ef](https://github.com/google-gemini/demolab/tree/482f4ef68d6faf4daca4443aca7a63d073f8f21d/skills/deep-research) | Apache-2.0 |
+| [gemini-frontend-design](.agents/skills/gemini-frontend-design/SKILL.md) | 按页面用途设计首屏、排版、配色和动效，并检查桌面端和移动端效果 | [Google Gemini DemoLab @ 482f4ef](https://github.com/google-gemini/demolab/tree/482f4ef68d6faf4daca4443aca7a63d073f8f21d/skills/gemini-frontend-design) | Apache-2.0 |
+
+Google 的研究 Skill 在本仓库使用 `gemini-deep-research` 标识，方便与已有的 `deep-research` 区分。
+
 ## 安装说明
 
 这些 Skill 同时保存在仓库的 .agents/skills/，并安装到本机 Codex 全局技能目录：
