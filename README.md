@@ -42,7 +42,7 @@ Google 的研究 Skill 在本仓库使用 `gemini-deep-research` 标识，方便
 
 ## Astra 与 Sol 协作
 
-[astra-sol-orchestrator](.agents/skills/astra-sol-orchestrator/SKILL.md) 由 Astra 对齐目标，向用户展示分工、模型和推理档，再调度 Sol 执行。最后由 Astra 检查实际产物并验收。
+[astra-sol-orchestrator](.agents/skills/astra-sol-orchestrator/SKILL.md) 由 Astra 按编号提出关键问题，列出目标、分工、模型档位与验收方法。用户明确批准当前计划后才开始执行或分派 Sol，只读调查也遵循这个流程。若实质调整范围、读写权限、分工或验收标准，Astra 会展示修订计划并再次等候批准。最终由 Astra 检查产物并验收。
 
 将整个 `.agents/skills/astra-sol-orchestrator/` 目录复制到个人 Codex 技能目录，保留 `agents/openai.yaml` 中的手动启用设置。主聊天选择 GPT-6.2 Astra 后即可试用。
 
