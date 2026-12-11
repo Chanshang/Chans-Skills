@@ -16,6 +16,14 @@
 
 完整交互示例见[问答样例](.agents/skills/clarify-queation/references/examples.md)。该技能为本仓库原创内容，显示名称保留 `clarify queation`，目录和技能标识为 `clarify-queation`。本次已同步到服务器的 `/root/.codex/skills/clarify-queation/`。其他机器使用时，将该目录复制到对应的 Codex 技能目录，并确认技能已被发现。中文调用的实际识别效果需要在目标环境试用确认。
 
+[grill-me](.agents/skills/grill-me/SKILL.md) 适合在动手前深入审视一项方案。它按轮次编号提问，每题附推荐答案。依赖上一轮决定的问题留到下一轮，项目事实由代理查证。
+
+```text
+$grill-me 帮我审视把现有命令行工具改成 Web 应用的方案，逐轮问我需要做哪些关键决定。
+```
+
+Codex 版将上游 `grilling` 的完整访谈规则放入 `grill-me`，可直接手动调用。来源为 [Matt Pocock Skills @ de544d8](https://github.com/mattpocock/skills/tree/de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e/skills/productivity)，[MIT 许可证](.agents/skills/grill-me/LICENSE) 随目录保留。
+
 ## 代码库理解与源码学习
 
 | Skill | 用途 | 来源版本 | 许可证 |
