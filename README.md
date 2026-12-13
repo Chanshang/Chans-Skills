@@ -48,19 +48,19 @@ Codex 版将上游 `grilling` 的完整访谈规则放入 `grill-me`，可直接
 
 Google 的研究 Skill 在本仓库使用 `gemini-deep-research` 标识，方便与已有的 `deep-research` 区分。
 
-## Astra 与 Sol 协作
+## 多代理协作
 
-[astra-sol-orchestrator](.agents/skills/astra-sol-orchestrator/SKILL.md) 由 Astra 按编号提出关键问题，列出目标、分工、模型档位与验收方法。用户明确批准当前计划后才开始执行或分派 Sol，只读调查也遵循这个流程。若实质调整范围、读写权限、分工或验收标准，Astra 会展示修订计划并再次等候批准。最终由 Astra 检查产物并验收。
+[multi-agent-collaboration](.agents/skills/multi-agent-collaboration/SKILL.md) 沿用当前聊天选择的模型与推理档。主控自主决定如何收集证据、是否并行做只读调查，以及怎样分工。计划先保存到项目惯用文档目录，通用任务默认使用 `~/docs/plans/`。主控展示计划与验收方法，等用户批准后执行和验收。
 
-将整个 `.agents/skills/astra-sol-orchestrator/` 目录复制到个人 Codex 技能目录，保留 `agents/openai.yaml` 中的手动启用设置。主聊天选择 GPT-6.2 Astra 后即可试用。
+将整个 `.agents/skills/multi-agent-collaboration/` 目录复制到个人 Codex 技能目录，保留 `agents/openai.yaml` 中的手动启用设置。已有用户可将原目录与个人 `AGENTS.md` 中的旧调用名一并迁移。
 
 ```text
-$astra-sol-orchestrator 给初学者做一个单文件中文 AI 介绍页，在桌面和手机上都能阅读。
+$multi-agent-collaboration 梳理当前项目的启动入口和测试方法，将计划保存到项目文档目录，最终交付带来源路径的中文说明。
 ```
 
 如希望在合适的任务上收到提醒，将下面这段加入个人 `~/.codex/AGENTS.md`。同意后仅对当前任务启用。
 
-> 用户未调用 `$astra-sol-orchestrator` 时，如果任务明显受益于独立分工和主控验收，可以提醒一次并说明收益，由用户选择启用或继续普通工作流。明确同意后读取 `~/.codex/skills/astra-sol-orchestrator/SKILL.md` 并执行。
+> 用户未调用 `$multi-agent-collaboration` 时，如果任务明显受益于独立分工和主控验收，可以提醒一次并说明收益，由用户选择启用或继续普通工作流。明确同意后读取 `~/.codex/skills/multi-agent-collaboration/SKILL.md` 并执行。
 
 ## 安装说明
 

@@ -1,0 +1,5 @@
+interface:
+  display_name: "多代理协作"
+  short_description: "由当前主聊天调度，核查证据、保存计划并验收完整交付"
+policy:
+  allow_implicit_invocation: false
