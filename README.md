@@ -1,6 +1,6 @@
 # Chan's Skills
 
-为 Codex 整理的个人技能库，覆盖需求澄清、多代理协作、代码学习、调研和前端设计。浏览下方目录即可打开每个 Skill 的说明。
+为 Codex 整理的个人技能库，覆盖需求澄清、多代理协作、代码学习、调研和前端设计。
 
 [提问与协作](#提问与协作) · [代码库理解](#代码库理解) · [调研与前端设计](#调研与前端设计) · [安装与使用](#安装与使用)
 
@@ -39,10 +39,8 @@
 
 **在其他项目中使用。** 把所需 Skill 的整个目录复制到个人 Codex 技能目录 `~/.codex/skills/`。维护用的 Windows 本机路径为 `C:/Users/Administrator/.codex/skills/`。更新时先核对上游变更和许可证，再同步常用副本。
 
-```text
-$grill-me 帮我审视把现有命令行工具改成 Web 应用的方案。
-$multi-agent-collaboration 梳理当前项目的启动入口和测试方法。
-```
+- `$grill-me` 帮我审视把现有命令行工具改成 Web 应用的方案。
+- `$multi-agent-collaboration` 梳理当前项目的启动入口和测试方法。
 
 <details>
 <summary>调用细节与迁移</summary>
