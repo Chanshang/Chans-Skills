@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研组会 PPT"
+  short_description: "从真实样例、论文图和实测指标出发，组织清楚、便于讲解的科研组会幻灯片"
+  default_prompt: "用 $research-meeting-slides 根据我的项目材料制作组会 PPT，保留我的排版习惯，让每页的结论都有证据。"
