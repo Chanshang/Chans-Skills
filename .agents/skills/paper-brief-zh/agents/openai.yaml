@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文精读与中文简报"
+  short_description: "按三档深度整理中文图文简报，完整翻译摘要，讲透研究背景、任务与目标并按篇归档"
+  default_prompt: "用 $paper-brief-zh 整理这些论文，先完整翻译摘要并讲清研究任务与目标，按我选择的档位解读方法和实验。"

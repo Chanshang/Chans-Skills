@@ -28,6 +28,8 @@
 
 ## 调研与前端设计
 
+- **[paper-brief-zh](.agents/skills/paper-brief-zh/SKILL.md)**<br>
+  按 A 快速了解、B 方法精读、C 深度研究整理中文图文简报。三档都完整翻译摘要，结合引言讲清任务和研究动机。可指定论文，也可先按研究方向选文。
 - **[gemini-deep-research](.agents/skills/gemini-deep-research/SKILL.md)**<br>
   将复杂调研拆成独立方向，核对一手来源，再汇总为带引用的报告。
 - **[gemini-frontend-design](.agents/skills/gemini-frontend-design/SKILL.md)**<br>
