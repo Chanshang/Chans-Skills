@@ -1,0 +1,5 @@
+interface:
+  display_name: "上下文与人类意图对齐"
+  short_description: "回顾历史决策与依据，复述当前意图，识别偏差并整理可带回原会话的共识"
+policy:
+  allow_implicit_invocation: false

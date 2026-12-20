@@ -10,6 +10,8 @@
   把模糊的需求整理成可以直接交给 AI 的问题。适合希望通过一轮简短补问找准重点时使用。
 - **[grill-me](.agents/skills/grill-me/SKILL.md)**<br>
   在动手前逐轮审视方案。问题编号，每题附推荐答案，只有依赖已明确的决定才放进当前一轮。
+- **[context-human-alignment](.agents/skills/context-human-alignment/SKILL.md)**<br>
+  在长会话或临时会话中回顾关键决策，核对你现在的意图与已有约束。讨论结束后可整理一段共识，带回原会话。
 - **[multi-agent-collaboration](.agents/skills/multi-agent-collaboration/SKILL.md)**<br>
   由当前聊天模型调查、制定计划和验收，自行决定是否并行取证。计划存到项目的惯用文档目录，通用任务默认用 `~/docs/plans/`，批准后进入执行。
 
