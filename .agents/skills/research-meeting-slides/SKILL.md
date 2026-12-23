@@ -71,3 +71,13 @@ description: 按 N2eStory 修订稿的偏好制作、重排或审阅中文科研
 - [ ] 逐页按实际显示的字号核对文字层级。每档字号都能说明用途，同级文字没有大小差异。尤其检查并排文本框、长行、图注和表格单元格，合并没有层级依据的字号。
 - [ ] 页面与表格底色一致，无模板遗留的白色填充块或绿色文字。标题、正文、表头、图表标签和页脚沿用黑灰配色。重点即使不靠颜色也能辨认，图注与表注投影时仍清楚。
 - [ ] 生成或编辑 PPT 后重新打开，按实际放映顺序检查页序、文字及表格单元格可编辑性。能渲染时按放映比例检查配色、三条横线、字号、遮挡、裁切和图注。无法验证的部分在交付时说明。
+
+## 按任务选读的专项参考
+
+- 新增页的内容、页序或版式尚在构思时，按[聊天内预览与 PPT 落稿](references/slide-previews.md)先出图，经用户确认后写入 PPT。
+- 绘制论文级流程图、放大内部机制或核对图文对应关系时，读[论文方法图与机制详图](references/academic-method-figures.md)。
+- 筛选生成样例、设计定性消融或判断实验能支持什么结论时，读[定性实验的选图、对照与归因](references/qualitative-comparisons.md)。
+- 编排多方法连续帧、添加点击说明或验证放映交互时，读[连续帧对比与可点击说明](references/interactive-storyboards.md)。
+- 实现页内开关或迁移隐藏说明页时，读[PowerPoint 原生动画触发器](references/pptx-native-triggers.md)。
+- 排查 PPTX 体积或制作轻量版时，读[PPTX 图片压缩](references/pptx-image-compression.md)。
+- 需要参考 Journal_v13 的真实取舍与反例时，读[EmoGraph 修订案例](references/emograph-revision-cases.md)。案例中的配置、视觉风格和页序仅适用于该示例。
