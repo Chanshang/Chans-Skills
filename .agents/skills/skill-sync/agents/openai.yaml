@@ -1,0 +1,6 @@
+interface:
+  display_name: "技能同步与归档"
+  short_description: "先建 Issue，再同步指定技能，回填问题、取舍和验证记录"
+  default_prompt: "请用 $skill-sync 同步本轮修改的技能，并把排查过程和验证结果归档到 Issue。"
+policy:
+  allow_implicit_invocation: false
