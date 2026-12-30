@@ -42,4 +42,4 @@ add_frame_toggles(slide._element, [
 
 - 静态页面和 PDF 默认显示原图。检查图层、点击区边界，以及触发器与图文逐帧对应。每帧应有一个 `interactiveSeq`，两次动作指向同一 Cover，依次设置 `style.visibility` 为 `hidden`、`visible`。
 - 在实际放映模式下依次单击 A → A → A → B，核对展开、收起、重开和独立保留，再核对翻页。分两次单击，等待画面稳定。LibreOffice 7.3.7.2 曾在快速双击时直接翻页。
-- EmoGraph Journal_v18 的第 11–14 页共 96 帧。该版使用上述时序，轻量版在 LibreOffice Impress 7.3.7.2 中逐帧验证，原图版每页抽查四帧。Windows PowerPoint 当时未实测。交付时按实际播放器、版本和验证范围报告结果。
+- 某份组会稿的第 11–14 页共 96 帧。该版使用上述时序，轻量版在 LibreOffice Impress 7.3.7.2 中逐帧验证，原图版每页抽查四帧。Windows PowerPoint 当时未实测。交付时按实际播放器、版本和验证范围报告结果。
