@@ -87,7 +87,7 @@ $multi-agent-collaboration
 ## 科研汇报
 
 - **[research-meeting-slides](.agents/skills/research-meeting-slides/SKILL.md)**<br>
-  制作、重排或审阅中文科研组会 PPT，按实验结果组织页面，用可编辑三线表呈现方法对比、定量消融和统计数据。
+  制作、重排或审阅中英文科研组会 PPT。参考[组会样页与空白模板](.agents/skills/research-meeting-slides/references/visual-style.md)，每页突出一组证据。复杂方法图单独维护，组会稿插入整图，定量消融使用原生三线表。
 
 ## 学术写作与科研
 

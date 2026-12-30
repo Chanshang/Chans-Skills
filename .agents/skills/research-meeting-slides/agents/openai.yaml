@@ -1,4 +1,4 @@
 interface:
   display_name: "科研组会 PPT"
   short_description: "参考真实周报版式，以一张主图、一组对照或一张三线表组织现场讲解"
-  default_prompt: "用 $research-meeting-slides 先看用户样页或内置脱敏样页，再用我的材料制作简洁的组会 PPT，复杂 Pipeline 从独立源稿整图插入。"
+  default_prompt: "用 $research-meeting-slides 先看用户样页或内置版式样页，再用我的材料制作简洁的组会 PPT，复杂 Pipeline 从独立源稿整图插入。"
