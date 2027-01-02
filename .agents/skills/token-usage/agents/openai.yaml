@@ -1,0 +1,4 @@
+interface:
+  display_name: "Token 用量复盘"
+  short_description: "从侧边会话复盘主会话的多代理或长任务用量，定位空等待和大回显"
+  default_prompt: "用 $token-usage 复盘来源主会话最近一次已完成的多代理或长任务，分开统计缓存输入、未缓存输入和输出，指出主要开销。"

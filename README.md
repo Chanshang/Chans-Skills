@@ -1,6 +1,6 @@
 # Chan's Skills
 
-为 Codex 整理的个人技能库，覆盖需求澄清、多代理协作、代码学习、调研、前端设计和科研组会汇报。
+为 Codex 整理的个人技能库，覆盖需求澄清、多代理协作、Token 用量复盘、代码学习、调研、前端设计和科研组会汇报。
 
 [提问与协作](#提问与协作) · [代码库理解](#代码库理解) · [调研与前端设计](#调研与前端设计) · [科研汇报](#科研汇报) · [学术写作与科研](#学术写作与科研) · [安装与使用](#安装与使用)
 
@@ -13,7 +13,9 @@
 - **[context-human-alignment](.agents/skills/context-human-alignment/SKILL.md)**<br>
   忘了当初为什么这样选、担心 AI 理解偏了，或想把问题问得更完整时使用。[查看三种用法与示例](#上下文与人类意图对齐)
 - **[multi-agent-collaboration](.agents/skills/multi-agent-collaboration/SKILL.md)**<br>
-  在长会话中启用一次，主控就能按需分派后续任务、复核成果，遇到关键取舍再与你商量。[查看会话初始化示例](#多代理协作)
+  在长会话中启用一次，主控就能按需分派后续任务、复核成果，遇到关键取舍再与你商量。[查看分工与长任务示例](#多代理协作)
+- **[token-usage](.agents/skills/token-usage/SKILL.md)**<br>
+  在侧边会话输入 `$token-usage`，查看主会话最近一次多代理或长任务中每个代理的用量。[查看统计范围与依赖](#token-用量复盘)
 - **[skill-sync](.agents/skills/skill-sync/SKILL.md)**<br>
   手动同步个人技能。先建或复用 GitHub Issue，发布后补充排查过程、选择理由、验证结果和提交链接。
 
@@ -46,7 +48,7 @@
 ```text
 $multi-agent-collaboration
 本会话要以已有原型为基线，逐个验证各模块的改进方案。
-你负责统筹和验收，自主分派批量审阅、调试和长时间监控。
+你负责统筹和验收，按需分派批量审阅和调试。每项长任务由同一人负责启动、监督和收尾。
 子代理使用 GPT-6.2 Sol，推理强度至少 High。
 重要计划和验证结果沿用项目文档目录。
 现在只确认你理解的目标和协作约定，等我给出第一个任务。
@@ -61,6 +63,30 @@ $multi-agent-collaboration
 > 按刚才讨论的方案改输入校验，用四个案例复测，再跑原有回归测试。把验证结果记到计划里。
 
 说“这次由你独立处理”可以临时调整分工，说“暂停多代理协作”或“退出多代理协作”可以结束持续调度。独立新聊天默认使用普通模式。
+
+**下载或批量作业**可以直接交代完成条件。
+
+> 继续上次的批量生成，先查在途任务，只补缺失项。让脚本等待，结束后核对清单，报成功数、失败数和首个异常。
+
+主控把[执行规范](.agents/skills/multi-agent-collaboration/references/worker-rules.md)传给独立子代理。负责人优先使用已有完成通知，也可用 [Python 等待脚本](.agents/skills/multi-agent-collaboration/scripts/wait_for_job.py)监督前台命令、退出码文件或自定义状态。等待超时后先核实现场。工具可能要求续等，脚本无法唤醒已结束的聊天。
+
+遇到特殊队列或多进程作业，执行者可以在授权范围内编写并验证适配脚本。默认把脱敏源码和验证说明存到本机 `~/.local/share/multi-agent-collaboration/supervisors/`，按日期和类别分目录。用 `python3 scripts/supervisors.py summary` 在技能目录查看分类统计。候选样本经用户确认后再纳入技能。[查看长任务与归档指南](.agents/skills/multi-agent-collaboration/references/long-jobs.md)
+
+### Token 用量复盘
+
+主任务完成后，从该聊天打开侧边会话，输入一行即可。无需预先启用多代理协作。
+
+```text
+$token-usage
+```
+
+默认分析来源主会话最近一次已完成、包含派工或持续至少 5 分钟的请求。没有符合条件的请求时，取最近一次已完成请求。直接在普通聊天中调用会分析当前聊天。也可以说“`$token-usage` 只看最后一轮”，或附上同一台主机上的目标会话链接。
+
+报告按主控、各级子代理和合计分列缓存输入、未缓存输入、输出和模型调用次数，附耗时与排查建议。输出已含推理。等待超时和长回显是排查线索，不能直接换算成可节省的 Token。
+
+**本机依赖**。在有 Codex 日志的主机上运行。脚本已用 Python 3.12 测试。安装 [ccusage](https://github.com/ccusage/ccusage) 后可离线交叉核对同日会话总量，例如用 npm 安装已验证版本 `npm install -g ccusage@20.1.7`。读取 `.jsonl.zst` 历史日志还需 `zstd` 命令。
+
+[复盘脚本](.agents/skills/token-usage/scripts/review.py)按本地请求记录去重并归属到指定轮次。缺少 ccusage 时会说明核对限制。缺少可用的逐请求记录时无法可靠拆分单轮。调用时运行一次，不启动后台监控。
 
 ## 代码库理解
 
